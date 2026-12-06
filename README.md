@@ -1,34 +1,34 @@
-# Pakan Mencit Otomatis
+# Automatic Mouse Feeder
 
-Alat pemberi pakan mencit otomatis berbasis ESP8266 (NodeMCU) dan servo 360°, dikendalikan lewat dashboard web.
+An automatic mouse feeder built on the ESP8266 (NodeMCU) and a 360° servo, controlled from a web dashboard.
 
-## Rangkaian
+## Wiring
 
-| Komponen       | Sambungan                         |
-|----------------|-----------------------------------|
-| Sinyal servo   | D5 (GPIO14)                       |
-| VCC servo      | 5V catu daya eksternal            |
-| GND servo      | GND catu daya dan GND ESP8266     |
+| Component      | Connection                          |
+|----------------|-------------------------------------|
+| Servo signal   | D5 (GPIO14)                         |
+| Servo VCC      | External 5V power supply            |
+| Servo GND      | Power supply GND and ESP8266 GND    |
 
-## Cara pakai
+## Usage
 
-1. Sambungkan HP ke WiFi `Pakan-Mencit-XXXX` dengan sandi `pakan1234`.
-2. Buka `http://192.168.4.1` di browser.
-3. Atur jadwal dan porsi pakan dari dashboard.
+1. Connect your phone to the `Pakan-Mencit-XXXX` WiFi network with the password `pakan1234`.
+2. Open `http://192.168.4.1` in a browser.
+3. Set the feeding schedule and portions from the dashboard.
 
-## Fitur
+## Features
 
-- Beri pakan manual atau terjadwal (hingga 8 jadwal).
-- Kalibrasi gram per porsi.
-- Perkiraan sisa stok pakan.
-- Riwayat pemberian pakan, bisa diunduh sebagai CSV.
+- Manual or scheduled feeding (up to 8 schedules).
+- Grams-per-portion calibration.
+- Remaining food estimate.
+- Feeding history, downloadable as CSV.
 
-## Upload ke ESP8266
+## Uploading to the ESP8266
 
-Library yang dibutuhkan: **ArduinoJson**. Library lainnya sudah termasuk di paket board ESP8266.
+Required library: **ArduinoJson**. The other libraries come with the ESP8266 board package.
 
 ```
 arduino-cli compile --fqbn esp8266:esp8266:nodemcuv2 --upload -p COM8 .
 ```
 
-Jika `index.html` diubah, jalankan `python gen_html.py` sebelum upload.
+If you edit `index.html`, run `python gen_html.py` before uploading.
