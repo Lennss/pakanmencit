@@ -8,6 +8,7 @@ const char INDEX_HTML[] PROGMEM = R"HTML(<!doctype html>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
 <title>Pakan Mencit</title>
+<meta name="author" content="Electrical Workshop">
 <style>
 :root{
   --bg:#E3E8EB;--surface:#F5F7F8;--ink:#1B2430;--steel:#5A6775;--rule:#C2CBD2;
@@ -65,6 +66,8 @@ button,input,select{font:inherit;color:inherit}
 .chip span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .chip.ok{color:var(--ok)}
 .chip.bad{color:var(--bad);border-color:currentColor}
+.credit{margin-top:32px;padding-top:16px;border-top:1px solid var(--rule);text-align:center;font-size:.8125rem;color:var(--steel)}
+.credit strong{color:var(--ink);font-weight:600}
 .view{animation:viewIn .22s ease-out}
 @keyframes viewIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 
@@ -521,6 +524,7 @@ input:hover,select:hover{border-color:var(--steel)}
         </div>
       </section>
     </main>
+    <footer class="credit">Dibuat oleh <strong>Electrical Workshop</strong></footer>
   </div>
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
